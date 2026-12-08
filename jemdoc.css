@@ -370,3 +370,20 @@ table.imgtable, table.imgtable td {
     border: none;
     text-align: left;
 }
+
+span.iconlinks a {
+    display: inline-flex;
+    align-items: center;
+    color: #8a93a6;
+    margin-right: 0.6em;
+    vertical-align: middle;
+    text-decoration: none;
+}
+span.iconlinks a:hover {
+    color: #527bbd;
+    text-decoration: none;
+}
+span.iconlinks .iconlabel {
+    margin-left: 0.25em;
+    font-size: 0.9em;
+}
