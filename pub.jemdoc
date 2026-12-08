@@ -1,6 +1,16 @@
 # jemdoc: menu{MENU}{pub.html}
 = Publication
 
+== Preprint
+- {{<font><b>}}Donghyeon Choi, Hyunmin Cho, Byeonghun Lee, Jee Eun Kim{{</b></font>}}, and {{<font><b>}}K.H. Jin{{<sup>†</sup>}}{{</b></font>}}, ``Constrained Search Spaces for Cost-Efficient Video Understanding Harnesses,'' arXiv preprint arXiv:2612.05546, 2026, \[[https://arxiv.org/abs/2612.05546 arXiv]\]
+
+- {{<font><b>}}Sunho Lee, Pureum Kim{{</b></font>}}, Hae Beom Lee{{<sup>†</sup>}}, and {{<font><b>}}K.H. Jin{{<sup>†</sup>}}{{</b></font>}}, ``Spectral Components Require Distinct Coefficients,'' arXiv preprint arXiv:2612.05565, 2026, \[[https://arxiv.org/abs/2612.05565 arXiv]\]
+
+- {{<font><b>}}Jee Eun Kim, Donghyeon Choi{{</b></font>}}, Sangjune An, Hae Beom Lee{{<sup>†</sup>}}, and {{<font><b>}}K.H. Jin{{<sup>†</sup>}}{{</b></font>}}, ``Fix Where It Fails: Root-Cause-Guided Agentic Harness Optimization for Scene Graph Generation,'' arXiv preprint arXiv:2611.27529, 2026, \[[https://arxiv.org/abs/2611.27529 arXiv]\]
+
+- JooKyung Yuh, Byungmin Park, Eunseo Choi, Jinheon Baek, Junmo Cho, Kyu Hyun Choi, Sung Ju Hwang, {{<font><b>}}K.H. Jin{{<sup>†</sup>}}{{</b></font>}}, and Hae Beom Lee{{<sup>†</sup>}}, ``Bayesian Model Discovery with Language Models: Closing the Loop between Hypotheses and Experiments,'' arXiv preprint arXiv:2610.25747, 2026, \[[https://arxiv.org/abs/2610.25747 arXiv]\]
+
+
 == Peer-reviewed
 === 2026
 - {{<font><b>}}Byeonghun Lee{{</b></font>}}, Jaedeok Kim, Sunghoon Im{{<sup>†</sup>}}, and {{<font><b>}} K.H. Jin{{<sup>†</sup>}}{{</b></font>}}, ``Target-Oriented Neural MPI Stitching for Novel View Synthesis,'' IEEE/CVF Winter Conference on Applications of Computer Vision ({{<span class="highlight">WACV</span>}}), 2027
