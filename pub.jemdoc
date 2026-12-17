@@ -13,6 +13,12 @@
 
 == Peer-reviewed
 === 2026
+- {{<font><b>}}Byeonghun Lee, SeonHwa Kim, Pureum Kim, Sunho Lee, Jee Eun Kim{{</b></font>}}, Youngpil Jeon, Junhong Min, Minyong Choi, and {{<font><b>}}K.H. Jin{{<sup>†</sup>}}{{</b></font>}}, ``GeoPolar: Few-Step RGB-to-Polarization Diffusion with Geometry Priors,'' International Conference on Learning Representations ({{<span class="highlight">ICLR</span>}}), 2027, \[[https://openreview.net/forum?id=0mV8ZM0zfY OpenReview]\]
+
+- {{<font><b>}}Byeonghun Lee, SeonHwa Kim, Sunho Lee{{</b></font>}}, Youngpil Jeon, Junhong Min, Minyong Choi, and {{<font><b>}}K.H. Jin{{<sup>†</sup>}}{{</b></font>}}, ``POLARIS: Polarimetric Spin-2 Equivariant Adapters for Monocular Metric Depth,'' International Conference on Learning Representations ({{<span class="highlight">ICLR</span>}}), 2027, \[[https://openreview.net/forum?id=7oXfx7L8Zw OpenReview]\]
+
+- {{<font><b>}}Woo Kyoung Han, Hyunmin Cho, Donghyeon Choi{{</b></font>}}, Jaeha Kung{{<sup>†</sup>}}, Donggyu Sim{{<sup>†</sup>}}, and {{<font><b>}}K.H. Jin{{<sup>†</sup>}}{{</b></font>}}, ``Self-Contained Probability Representation for Deployable Lossless Image Compression,'' International Conference on Learning Representations ({{<span class="highlight">ICLR</span>}}), 2027, \[[https://openreview.net/forum?id=y9LJythU4T OpenReview]\]
+
 - {{<font><b>}}Byeonghun Lee{{</b></font>}}, Jaedeok Kim, Sunghoon Im{{<sup>†</sup>}}, and {{<font><b>}} K.H. Jin{{<sup>†</sup>}}{{</b></font>}}, ``Target-Oriented Neural MPI Stitching for Novel View Synthesis,'' IEEE/CVF Winter Conference on Applications of Computer Vision ({{<span class="highlight">WACV</span>}}), 2027
 
 - J. Kim , J. Yu , E. Kim , H. Jang , S. Kim , J. Kim , {{<font><b>}}K.H. Jin{{</b></font>}}, J. Rah , H. Kim{{<sup>†</sup>}} and J. Choi{{<sup>†</sup>}},``Neural oscillation and non-oscillation separator for highly time-resolved decomposition of beta band activity,'' NeuroImage, 2026
