@@ -12,7 +12,7 @@
 
 
 == Peer-reviewed
-=== 2026
+=== 2027
 - {{<font><b>}}Byeonghun Lee, SeonHwa Kim, Pureum Kim, Sunho Lee, Jee Eun Kim{{</b></font>}}, Youngpil Jeon, Junhong Min, Minyong Choi, and {{<font><b>}}K.H. Jin{{<sup>†</sup>}}{{</b></font>}}, ``GeoPolar: Few-Step RGB-to-Polarization Diffusion with Geometry Priors,'' International Conference on Learning Representations ({{<span class="highlight">ICLR</span>}}), 2027, \[[https://openreview.net/forum?id=0mV8ZM0zfY OpenReview]\]
 
 - {{<font><b>}}Byeonghun Lee, SeonHwa Kim, Sunho Lee{{</b></font>}}, Youngpil Jeon, Junhong Min, Minyong Choi, and {{<font><b>}}K.H. Jin{{<sup>†</sup>}}{{</b></font>}}, ``POLARIS: Polarimetric Spin-2 Equivariant Adapters for Monocular Metric Depth,'' International Conference on Learning Representations ({{<span class="highlight">ICLR</span>}}), 2027, \[[https://openreview.net/forum?id=7oXfx7L8Zw OpenReview]\]
@@ -21,6 +21,7 @@
 
 - {{<font><b>}}Byeonghun Lee{{</b></font>}}, Jaedeok Kim, Sunghoon Im{{<sup>†</sup>}}, and {{<font><b>}} K.H. Jin{{<sup>†</sup>}}{{</b></font>}}, ``Target-Oriented Neural MPI Stitching for Novel View Synthesis,'' IEEE/CVF Winter Conference on Applications of Computer Vision ({{<span class="highlight">WACV</span>}}), 2027
 
+=== 2026
 - J. Kim , J. Yu , E. Kim , H. Jang , S. Kim , J. Kim , {{<font><b>}}K.H. Jin{{</b></font>}}, J. Rah , H. Kim{{<sup>†</sup>}} and J. Choi{{<sup>†</sup>}},``Neural oscillation and non-oscillation separator for highly time-resolved decomposition of beta band activity,'' NeuroImage, 2026
 
 - {{<font><b>}}Pureum Kim{{</b></font>}}, Younggeon Ryu, {{<font><b>}}Dongyoon Lee{{</b></font>}}, Hae Beom Lee{{<sup>†</sup>}}, {{<font><b>}}Kyong Hwan Jin{{<sup>†</sup>}}{{</b></font>}},``ProPolar: Progressive Polar Decomposition for Implicit Neural Representations,'' ({{<span class="highlight">NeurIPS</span>}}), 2026, Accepted,\[[https://pur3um.github.io/ProPolar/ Project]\]
